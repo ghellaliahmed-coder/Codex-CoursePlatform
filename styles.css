@@ -1,0 +1,102 @@
+/* Codex homepage styles */
+:root {
+  --purple:#5624d0; --purple-dark:#38168f; --text:#1c1d1f;
+  --muted:#6a6f73; --border:#d1d7dc; --soft:#f7f7f8;
+  --space:1rem; --radius:8px; --width:1200px;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0; color:var(--text); background:#fff;
+  font:16px/1.6 Arial,Helvetica,sans-serif;
+}
+a { color:inherit; text-decoration:none; }
+button,input { font:inherit; }
+img { display:block; max-width:100%; }
+h1,h2,h3,p { margin-top:0; }
+h1,h2,h3 { line-height:1.2; }
+.container { width:min(calc(100% - 2rem),var(--width)); margin:auto; }
+.sr-only {
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
+button:focus-visible,a:focus-visible,input:focus-visible {
+  outline:3px solid #8ab4f8; outline-offset:2px;
+}
+.site-header {
+  position:sticky; top:0; z-index:10; background:#fff;
+  border-bottom:1px solid var(--border);
+}
+.navbar { min-height:72px; display:flex; align-items:center; gap:24px; }
+.logo { color:var(--purple); font-size:28px; font-weight:800; }
+.nav-link { padding:8px; font-weight:600; }
+.nav-link:hover { color:var(--purple); }
+.search { display:flex; }
+.navbar-search { flex:1; max-width:500px; }
+.search input {
+  min-width:0; width:100%; min-height:46px; padding:8px 16px;
+  border:1px solid var(--text); background:#fff; color:var(--text);
+}
+.navbar-search input { border-radius:4px 0 0 4px; }
+.btn {
+  min-height:46px; padding:8px 24px; border:0; border-radius:0 4px 4px 0;
+  color:#fff; background:var(--purple); font-weight:700; cursor:pointer;
+}
+.btn:hover { background:var(--purple-dark); }
+.hero { background:var(--soft); border-bottom:1px solid var(--border); }
+.hero-content {
+  min-height:430px; display:flex; flex-direction:column;
+  justify-content:center; align-items:flex-start;
+}
+.eyebrow {
+  margin-bottom:8px; color:var(--purple); font-size:14px;
+  font-weight:700; letter-spacing:.06em; text-transform:uppercase;
+}
+h1 { max-width:700px; margin-bottom:24px; font-size:clamp(36px,5vw,64px); font-weight:800; }
+.intro { max-width:650px; margin-bottom:24px; color:var(--muted); font-size:20px; }
+.courses-section { padding:64px 0; background:var(--soft); }
+.section-heading { display:flex; align-items:end; justify-content:space-between; margin-bottom:24px; }
+.section-heading .eyebrow { margin-bottom:4px; }
+h2 { margin:0; font-size:36px; }
+.search-status { margin:0 0 16px; color:var(--muted); font-size:14px; }
+.course-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; }
+.course-card {
+  display:flex; flex-direction:column; overflow:hidden; min-width:0;
+  border:1px solid var(--border); border-radius:var(--radius);
+  background:#fff; box-shadow:0 2px 6px rgb(0 0 0 / 8%);
+  transition:transform .2s,box-shadow .2s;
+}
+.course-card:hover { transform:translateY(-4px); box-shadow:0 4px 12px rgb(0 0 0 / 12%); }
+.course-image { width:100%; aspect-ratio:16/9; object-fit:cover; }
+.course-body { display:flex; flex:1; flex-direction:column; padding:16px; }
+.course-title { margin:0 0 8px; font-size:16px; line-height:1.35; }
+.instructor { margin:0 0 8px; color:var(--muted); font-size:14px; }
+.rating { display:flex; align-items:center; gap:5px; margin-bottom:8px; font-size:14px; }
+.stars { color:#e59819; letter-spacing:-2px; }
+.reviews { color:var(--muted); }
+.meta { margin-bottom:16px; color:var(--muted); font-size:14px; }
+.price { margin:auto 0 0; font-size:20px; font-weight:800; }
+.course-card[hidden],.no-results[hidden] { display:none; }
+.no-results {
+  margin:24px 0 0; padding:24px; border:1px solid var(--border);
+  border-radius:var(--radius); background:#fff; color:var(--muted); text-align:center;
+}
+.footer {
+  padding:24px 16px; background:#1c1d1f; color:#d1d7dc; text-align:center;
+}
+.footer p { margin:0; color:inherit; font-size:14px; }
+@media (max-width:1000px) {
+  .course-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:600px) {
+  .navbar { flex-wrap:wrap; gap:8px 16px; padding:12px 0; }
+  .logo { font-size:24px; }
+  .navbar-search { flex-basis:100%; max-width:none; }
+  .hero-content { min-height:400px; padding-top:40px; padding-bottom:40px; }
+  h1 { font-size:36px; }
+  .intro { font-size:16px; }
+  .courses-section { padding:40px 0; }
+  .section-heading { align-items:flex-start; }
+  h2 { font-size:28px; }
+  .course-grid { grid-template-columns:1fr; gap:16px; }
+}

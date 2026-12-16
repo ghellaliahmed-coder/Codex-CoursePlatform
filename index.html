@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find programming, technology, data and design courses on Codex.">
+  <title>Codex | Online Courses</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#top">Codex</a>
+      <a class="nav-link" href="#courses">Courses</a>
+      <form class="search navbar-search" id="top-search" role="search">
+        <label class="sr-only" for="top-input">Search courses</label>
+        <input id="top-input" type="search" placeholder="Search for courses..." autocomplete="off">
+        <button class="btn" type="submit" href="#courses">Search</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Learn without limits</p>
+        <h1>Learn skills that move you forward.</h1>
+        <p class="intro">Explore practical courses taught by experienced instructors and build skills for your future.</p>
+      </div>
+    </section>
+
+    <section class="courses-section" id="courses">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Learn something new</p>
+            <h2>Featured courses</h2>
+          </div>
+        </div>
+        <p class="search-status" id="search-status" aria-live="polite">Showing all 10 courses</p>
+        <div class="course-grid" id="course-grid"></div>
+        <p class="no-results" id="no-results" role="status" hidden>No courses found. Try another course name or instructor.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Codex. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
