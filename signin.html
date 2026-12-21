@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to your Codex student account.">
+  <title>Sign in | Codex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Codex</a>
+      <a class="nav-link" href="index.html#courses">Courses</a>
+      <div class="nav-auth" id="nav-auth">
+        <a class="nav-link" href="signin.html" aria-current="page">Sign in</a>
+        <a class="btn btn-rounded" href="signup.html">Sign up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-section">
+    <div class="auth-card">
+      <p class="eyebrow">Student account</p>
+      <h1>Sign in</h1>
+      <p class="auth-intro">Welcome back. Enter your details to continue.</p>
+      <p class="form-message" id="form-message" role="status" hidden></p>
+      <form id="signin-form" method="post" novalidate>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+          <p class="field-error" id="email-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-error" required>
+          <p class="field-error" id="password-error"></p>
+        </div>
+        <button class="btn btn-rounded btn-block" type="submit">Sign in</button>
+      </form>
+      <p class="auth-switch">New to Codex? <a href="signup.html">Create an account</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Codex. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js" defer></script>
+</body>
+</html>

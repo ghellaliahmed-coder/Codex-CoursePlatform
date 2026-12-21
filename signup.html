@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create a student account on Codex.">
+  <title>Sign up | Codex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Codex</a>
+      <a class="nav-link" href="index.html#courses">Courses</a>
+      <div class="nav-auth" id="nav-auth">
+        <a class="nav-link" href="signin.html">Sign in</a>
+        <a class="btn btn-rounded" href="signup.html" aria-current="page">Sign up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-section">
+    <div class="auth-card">
+      <p class="eyebrow">Student account</p>
+      <h1>Sign up</h1>
+      <p class="auth-intro">Create your account to start learning on Codex.</p>
+      <p class="form-message" id="form-message" role="status" hidden></p>
+      <form id="signup-form" method="post" novalidate>
+        <div class="form-field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" aria-describedby="fullName-error" required>
+          <p class="field-error" id="fullName-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error" required>
+          <p class="field-error" id="phone-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" required>
+          <p class="field-error" id="email-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="university">University Name</label>
+          <input id="university" name="university" type="text" autocomplete="organization" aria-describedby="university-error" required>
+          <p class="field-error" id="university-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="major">Major / Specialization</label>
+          <input id="major" name="major" type="text" autocomplete="off" aria-describedby="major-error" required>
+          <p class="field-error" id="major-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-error" required>
+          <p class="field-error" id="password-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" aria-describedby="confirmPassword-error" required>
+          <p class="field-error" id="confirmPassword-error"></p>
+        </div>
+        <button class="btn btn-rounded btn-block" type="submit">Create account</button>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="signin.html">Sign in</a></p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Codex. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js" defer></script>
+</body>
+</html>
