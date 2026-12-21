@@ -100,3 +100,47 @@ h2 { margin:0; font-size:36px; }
   h2 { font-size:28px; }
   .course-grid { grid-template-columns:1fr; gap:16px; }
 }
+
+/* Student sign-in and sign-up */
+.nav-auth { display:flex; align-items:center; gap:8px; margin-left:auto; }
+.nav-user { font-weight:600; max-width:160px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.nav-signout { border:0; background:none; color:inherit; cursor:pointer; }
+.btn-rounded { display:inline-flex; align-items:center; justify-content:center; border-radius:4px; }
+.btn-block { width:100%; }
+.auth-page { min-height:100vh; display:flex; flex-direction:column; }
+.auth-section { flex:1; padding:64px 1rem; background:var(--soft); }
+.auth-card {
+  max-width:480px; margin:auto; padding:32px;
+  border:1px solid var(--border); border-radius:var(--radius);
+  background:#fff; box-shadow:0 2px 6px rgb(0 0 0 / 8%);
+}
+.auth-card h1 { margin-bottom:8px; font-size:36px; }
+.auth-intro { margin-bottom:24px; color:var(--muted); }
+.form-field { margin-bottom:16px; }
+.form-field label { display:block; margin-bottom:4px; font-size:14px; font-weight:700; }
+.form-field input {
+  width:100%; min-height:46px; padding:8px 16px;
+  border:1px solid var(--text); border-radius:4px; background:#fff; color:var(--text);
+}
+.form-field input { scroll-margin-top:120px; } /* keep the label below the sticky header */
+.form-field input[aria-invalid="true"] { border-color:#b32d0f; }
+.field-error { margin:4px 0 0; color:#b32d0f; font-size:14px; }
+.field-error:empty { display:none; }
+.form-message {
+  margin-bottom:16px; padding:8px 16px; border:1px solid var(--purple);
+  border-radius:4px; font-size:14px;
+}
+.form-message.is-error { border-color:#b32d0f; color:#b32d0f; }
+.form-message[hidden] { display:none; }
+.auth-switch { margin:16px 0 0; color:var(--muted); font-size:14px; text-align:center; }
+.auth-switch a { color:var(--purple); font-weight:700; }
+.auth-switch a:hover { text-decoration:underline; }
+@media (max-width:600px) {
+  .navbar-search { order:1; }
+  .nav-auth { gap:4px; }
+  .nav-auth .btn { min-height:40px; padding:8px 12px; }
+  .nav-user { max-width:100px; }
+  .auth-section { padding:40px 1rem; }
+  .auth-card { padding:24px 16px; }
+  .auth-card h1 { font-size:28px; }
+}
