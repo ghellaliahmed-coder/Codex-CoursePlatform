@@ -144,3 +144,46 @@ h2 { margin:0; font-size:36px; }
   .auth-card { padding:24px 16px; }
   .auth-card h1 { font-size:28px; }
 }
+
+/* Course details page */
+.course-card { position:relative; }
+.course-title a::after { content:""; position:absolute; inset:0; } /* makes the whole card clickable */
+.course-hero { padding:48px 0; background:var(--soft); border-bottom:1px solid var(--border); }
+.course-hero-text { max-width:760px; }
+.course-hero h1 { margin-bottom:16px; font-size:clamp(28px,4vw,44px); }
+.course-hero .intro { margin-bottom:16px; }
+.course-facts { margin:0; }
+.course-layout {
+  display:grid; grid-template-columns:minmax(0,1fr) 340px;
+  align-items:start; gap:48px; padding:48px 0;
+}
+.course-content { grid-column:1; grid-row:1; display:grid; gap:40px; }
+.course-content h2 { margin-bottom:16px; font-size:24px; }
+.course-content ul { margin:0; padding-left:20px; }
+.course-content section > p:last-child { margin-bottom:0; }
+.purchase-card {
+  grid-column:2; position:sticky; top:96px; overflow:hidden;
+  border:1px solid var(--border); border-radius:var(--radius);
+  background:#fff; box-shadow:0 2px 6px rgb(0 0 0 / 8%);
+}
+.purchase-body { padding:24px; }
+.purchase-price { margin-bottom:16px; font-size:32px; font-weight:800; line-height:1.2; }
+.purchase-body h2 { margin:24px 0 8px; font-size:16px; }
+.purchase-body ul { margin:0; padding-left:20px; color:var(--muted); font-size:14px; }
+.learn-box { padding:24px; border:1px solid var(--border); border-radius:var(--radius); }
+.learn-list { display:grid; grid-template-columns:1fr 1fr; gap:8px 32px; }
+.curriculum { border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; }
+.curriculum details + details { border-top:1px solid var(--border); }
+.curriculum summary { padding:16px; background:var(--soft); font-weight:700; cursor:pointer; }
+.curriculum summary:focus-visible { outline:3px solid #8ab4f8; outline-offset:-3px; }
+.curriculum summary span { float:right; color:var(--muted); font-size:14px; font-weight:400; }
+.curriculum ul { padding:16px 16px 16px 40px; }
+@media (max-width:900px) {
+  .course-layout { grid-template-columns:minmax(0,1fr); gap:32px; padding:32px 0; }
+  .purchase-card,.course-content { grid-column:1; grid-row:auto; }
+  .purchase-card { position:static; }
+}
+@media (max-width:600px) {
+  .course-hero { padding:32px 0; }
+  .learn-list { grid-template-columns:1fr; }
+}

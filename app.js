@@ -1,5 +1,6 @@
+// The last value is optional: the link to the course details page.
 const courses = [
-  ["Complete Web Development Bootcamp","Mahmoud Fituri","4.8","2,340","32 hours · 18 sections","$49.99","1516321318423-f06f85e504b3","Person working on a computer"],
+  ["Complete Web Development Bootcamp","Mahmoud Fituri","4.8","2,340","32 hours · 18 sections","$49.99","1516321318423-f06f85e504b3","Person working on a computer","course.html"],
   ["Python Programming for Beginners","Emad Kafu","4.7","1,820","18 hours · 12 sections","$39.99","1515879218367-8466d910aaa4","Code displayed on a computer screen"],
   ["Data Analysis with Python","Ahmed Algellali","4.9","3,120","24 hours · 15 sections","$54.99","1551288049-bebda4e38f71","Data analytics dashboard"],
   ["UI/UX Design Fundamentals","Mustafa Osama","4.6","980","14 hours · 10 sections","$34.99","1558655146-d09347e92766","UI and UX design workspace"],
@@ -21,7 +22,7 @@ grid.innerHTML = courses.map(c => `
   <article class="course-card">
     <img class="course-image" src="https://images.unsplash.com/photo-${c[6]}?auto=format&fit=crop&w=800&q=80" alt="${c[7]}" loading="lazy">
     <div class="course-body">
-      <h3 class="course-title">${c[0]}</h3>
+      <h3 class="course-title">${c[8] ? `<a href="${c[8]}">${c[0]}</a>` : c[0]}</h3>
       <p class="instructor">${c[1]}</p>
       <div class="rating"><strong>${c[2]}</strong><span class="stars" aria-label="${c[2]} out of 5 stars">★★★★★</span><span class="reviews">(${c[3]})</span></div>
       <div class="meta">${c[4]}</div>
