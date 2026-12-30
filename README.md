@@ -2,7 +2,7 @@
 
 Codex is the front end of an online course website. Visitors can browse courses, search for one, read its details and create a student account.
 
-We are two students building this project for a web design course, to practice HTML, CSS and JavaScript. It uses no frameworks or libraries.
+This project was created by **Mahmoud Fituri** and **Ahmed Ghellali** for a web design course, to practice HTML, CSS and JavaScript. It uses no frameworks or libraries.
 
 ## Features
 
