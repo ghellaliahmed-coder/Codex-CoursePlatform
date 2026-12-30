@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn UI/UX design on Codex: user research, wireframes, visual design and testing.">
+  <title>UI/UX Design Fundamentals | Codex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Codex</a>
+      <a class="nav-link" href="index.html#courses">Courses</a>
+      <div class="nav-auth" id="nav-auth">
+        <a class="nav-link" href="signin.html">Sign in</a>
+        <a class="btn btn-rounded" href="signup.html">Sign up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Course title and summary -->
+    <section class="course-hero">
+      <div class="container">
+        <div class="course-hero-text">
+          <p class="eyebrow">Design</p>
+          <h1>UI/UX Design Fundamentals</h1>
+          <p class="intro">Learn how to understand users, plan simple screens and design interfaces that are easy to use.</p>
+          <div class="rating"><strong>4.6</strong><span class="stars" role="img" aria-label="4.6 out of 5 stars">★★★★★</span><span class="reviews">(980 ratings)</span></div>
+          <p class="course-facts">Created by <strong>Mustafa Osama</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container course-layout">
+      <!-- Price card: beside the content on desktop, above it on mobile -->
+      <aside class="purchase-card" aria-label="Course price">
+        <img class="course-image" src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80" alt="UI and UX design workspace">
+        <div class="purchase-body">
+          <p class="purchase-price">$34.99</p>
+          <a class="btn btn-rounded btn-block" href="signup.html">Enroll now</a>
+          <h2>This course includes</h2>
+          <ul>
+            <li>14 hours of video</li>
+            <li>10 sections</li>
+            <li>Practical projects</li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="course-content">
+        <section class="learn-box">
+          <h2>What you'll learn</h2>
+          <ul class="learn-list">
+            <li>Explain the difference between UI and UX</li>
+            <li>Learn what users need</li>
+            <li>Plan screens with wireframes</li>
+            <li>Choose colors and fonts</li>
+            <li>Build a clickable prototype</li>
+            <li>Test a design with real users</li>
+          </ul>
+        </section>
+
+        <!-- <details> opens and closes without any JavaScript -->
+        <section>
+          <h2>Course content</h2>
+          <p class="meta">5 modules · 10 sections · 14 hours</p>
+          <div class="curriculum">
+            <details open>
+              <summary>Introduction to UI and UX <span>2 hours</span></summary>
+              <ul>
+                <li>What UI and UX mean</li>
+                <li>The design process</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Understanding users <span>3 hours</span></summary>
+              <ul>
+                <li>User interviews</li>
+                <li>Personas and user flows</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Wireframes and layout <span>3 hours</span></summary>
+              <ul>
+                <li>Drawing wireframes</li>
+                <li>Grids and spacing</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Visual design <span>3 hours</span></summary>
+              <ul>
+                <li>Colors and contrast</li>
+                <li>Fonts and components</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Prototype and testing <span>3 hours</span></summary>
+              <ul>
+                <li>Building a prototype</li>
+                <li>Testing with users</li>
+              </ul>
+            </details>
+          </div>
+        </section>
+
+        <section>
+          <h2>Requirements</h2>
+          <ul>
+            <li>No design experience is needed</li>
+            <li>A computer with a web browser</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>About this course</h2>
+          <p>This course takes one app idea from the first sketch to a design that people can try. You will learn the reasons behind good design choices.</p>
+          <p>By the end, you will have a tested prototype that you can show in your portfolio.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Codex. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js" defer></script>
+</body>
+</html>
