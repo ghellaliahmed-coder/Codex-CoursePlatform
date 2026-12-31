@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn web development on Codex: HTML, CSS, JavaScript and full projects.">
+  <title>Complete Web Development Bootcamp | Codex</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="index.html">Codex</a>
+      <a class="nav-link" href="index.html#courses">Courses</a>
+      <div class="nav-auth" id="nav-auth">
+        <a class="nav-link" href="signin.html">Sign in</a>
+        <a class="btn btn-rounded" href="signup.html">Sign up</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Course title and summary -->
+    <section class="course-hero">
+      <div class="container">
+        <div class="course-hero-text">
+          <p class="eyebrow">Web Development</p>
+          <h1>Complete Web Development Bootcamp</h1>
+          <p class="intro">Learn HTML, CSS and JavaScript from the beginning, and practice by building real projects.</p>
+          <div class="rating"><strong>4.8</strong><span class="stars" role="img" aria-label="4.8 out of 5 stars">★★★★★</span><span class="reviews">(2,340 ratings)</span></div>
+          <p class="course-facts">Created by <strong>Mahmoud Fituri</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <div class="container course-layout">
+      <!-- Price card: beside the content on desktop, above it on mobile -->
+      <aside class="purchase-card" aria-label="Course price">
+        <img class="course-image" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80" alt="Person working on a computer">
+        <div class="purchase-body">
+          <p class="purchase-price">$49.99</p>
+          <a class="btn btn-rounded btn-block" href="signup.html">Enroll now</a>
+          <h2>This course includes</h2>
+          <ul>
+            <li>32 hours of video</li>
+            <li>18 sections</li>
+            <li>Practical projects</li>
+          </ul>
+        </div>
+      </aside>
+
+      <div class="course-content">
+        <section class="learn-box">
+          <h2>What you'll learn</h2>
+          <ul class="learn-list">
+            <li>Structure pages with semantic HTML</li>
+            <li>Style pages with CSS, Flexbox and Grid</li>
+            <li>Make layouts that work on any screen</li>
+            <li>Add interaction with JavaScript</li>
+            <li>Check and submit forms</li>
+            <li>Share your work with Git and GitHub</li>
+          </ul>
+        </section>
+
+        <!-- <details> opens and closes without any JavaScript -->
+        <section>
+          <h2>Course content</h2>
+          <p class="meta">6 modules · 18 sections · 32 hours</p>
+          <div class="curriculum">
+            <details open>
+              <summary>HTML foundations <span>4 hours</span></summary>
+              <ul>
+                <li>How the web works</li>
+                <li>Text, links and images</li>
+                <li>Semantic page structure</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Styling with CSS <span>6 hours</span></summary>
+              <ul>
+                <li>Selectors and colors</li>
+                <li>The box model</li>
+                <li>Fonts and spacing</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Responsive layouts <span>5 hours</span></summary>
+              <ul>
+                <li>Flexbox</li>
+                <li>CSS Grid</li>
+                <li>Media queries</li>
+              </ul>
+            </details>
+            <details>
+              <summary>JavaScript basics <span>8 hours</span></summary>
+              <ul>
+                <li>Variables and functions</li>
+                <li>Arrays and objects</li>
+                <li>Changing the page with the DOM</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Forms and teamwork <span>4 hours</span></summary>
+              <ul>
+                <li>Building accessible forms</li>
+                <li>Form validation</li>
+                <li>Git and GitHub</li>
+              </ul>
+            </details>
+            <details>
+              <summary>Final project <span>5 hours</span></summary>
+              <ul>
+                <li>Planning the website</li>
+                <li>Building the pages</li>
+                <li>Testing and publishing</li>
+              </ul>
+            </details>
+          </div>
+        </section>
+
+        <section>
+          <h2>Requirements</h2>
+          <ul>
+            <li>No programming experience is needed</li>
+            <li>A computer with a web browser and a code editor</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>About this course</h2>
+          <p>This course starts with a simple HTML page and adds one skill at a time. You will style your pages, make them fit every screen, and use JavaScript to make them interactive.</p>
+          <p>In the final project, you will put these skills together to plan, build and publish a complete website.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Codex. All rights reserved.</p>
+  </footer>
+
+  <script src="auth.js" defer></script>
+</body>
+</html>
